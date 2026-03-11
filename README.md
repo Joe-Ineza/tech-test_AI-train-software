@@ -17,7 +17,7 @@ Requirements:
 
 - requirements.txt exists and is used during build (pip install -r requirements.txt)
 - pytest must be included/pinned in requirements.txt
-- The image must run tests by default (use: `CMD ["python", "-m", "pytest", "-v"]`).
+- The image must run tests by default (use: `CMD ["pytest", "-v"]`).
 - The build must install dependencies from `requirements.txt`.
 
 ### 2) requirements.txt (required)
